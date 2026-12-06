@@ -17,6 +17,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Introduction
@@ -24,7 +26,7 @@ layout:
 You’ll be creating text using [GUI objects](https://create.roblox.com/docs/reference/engine/classes/GuiObject) as frames:
 
 ```lua
-local Text = require(script.TextPlus)
+local Text = require(path.to.TextPlus)
 
 local frame = script.frame
 

@@ -1,10 +1,33 @@
+---
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
+---
+
 # XML to Luau
 
 {% stepper %}
 {% step %}
 ### Visit conversion website
 
-Head over to my website, [LuauXML](https://alexanderlindholt.github.io/LuauXML/).
+Head over to my website, [LuauFont](https://alexanderlindholt.github.io/LuauFont).
 {% endstep %}
 
 {% step %}
